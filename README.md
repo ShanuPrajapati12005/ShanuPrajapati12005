@@ -10,10 +10,10 @@
 </p>
 
 <p align="center">
-  <a href="#about-me">About me</a> &nbsp; / &nbsp; <a href="#projects">Projects</a> &nbsp; / &nbsp; <a href="#tech-stack">Tech stack</a> &nbsp; / &nbsp; <a href="#github-stats">GitHub stats</a>
+  <a href="#about-me">About me</a> &nbsp; / &nbsp; <a href="#projects">Projects</a> &nbsp; / &nbsp; <a href="#tech-stack">Tech stack</a> &nbsp; / &nbsp; <a href="#github-stats">GitHub stats</a> &nbsp; / &nbsp; <a href="#leetcode">LeetCode</a>
 </p>
 
-<a href="https://shanuprajapati.vercel.app/#results"><img src="./assets/highlights.svg" width="100%" alt="3× hackathon winner · 900+ DSA problems including 600+ on LeetCode · AINCAT 2026 AIR 3,842"></a>
+<a href="https://shanuprajapati.vercel.app/#results"><img src="./assets/highlights.svg" width="100%" alt="3× hackathon winner · 900+ DSA problems · 1,750 peak LeetCode rating · AINCAT 2026 AIR 3,842"></a>
 
 ## About me
 
@@ -43,7 +43,7 @@ I also completed an **AI internship**. My current focus is on building agents th
 - **Three hackathon wins** — Build With Gemini, Web Wizards 2.0 and Ctrl + Alt + Defeat at Techspradha 2025.
 - **Top 11 at HackDays Delhi** — built a full-stack app in under 24 hours.
 - **AIR 3,842 in AINCAT 2026** out of 470,000+ participants.
-- **900+ problems solved** across LeetCode, Codeforces and GeeksforGeeks, including **[600+ on LeetCode](https://leetcode.com/u/Shanu_Prajapati/)** with a peak rating of **1,750**.
+- **900+ problems solved** across LeetCode, Codeforces and GeeksforGeeks, with a peak LeetCode contest rating of **1,750**. [See my current breakdown](#leetcode).
 
 </details>
 
@@ -196,10 +196,16 @@ Click a cover to open the project, or expand **Under the hood** for the engineer
 
 ## GitHub stats
 
-<a href="https://github.com/ShanuPrajapati12005?tab=repositories"><img src="./assets/activity.svg" width="100%" alt="My GitHub contribution calendar, active days, public repositories, stars and most-used languages"></a>
+<a href="https://github.com/ShanuPrajapati12005?tab=repositories"><img src="./assets/activity.svg" width="100%" alt="Animated snake eating my GitHub contributions, plus active days, public repositories, stars and most-used languages"></a>
 
 <p align="center">
   <a href="https://github.com/ShanuPrajapati12005"><img src="./assets/streak.svg" width="100%" alt="Shanu’s GitHub contribution streak"></a>
+</p>
+
+## LeetCode
+
+<p align="center">
+  <a href="https://leetcode.com/u/Shanu_Prajapati/"><img src="https://leetcard.jacoblin.cool/Shanu_Prajapati?theme=dark&amp;ext=heatmap" width="680" alt="Shanu_Prajapati on LeetCode · Solved problems by difficulty, ranking and 52-week activity heatmap"></a>
 </p>
 
 ---
