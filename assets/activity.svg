@@ -9,7 +9,7 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#fff4e3}
 </style>
 <defs><linearGradient id="tail"><stop stop-color="#ff733b" stop-opacity="0"/><stop offset="1" stop-color="#ffb171"/></linearGradient></defs>
 <rect width="1120" height="382" fill="#100e19" rx="22"/>
-<text x="39" y="61" class="num">320</text><text x="39" y="92" class="label">Contributions · 1 year</text>
+<text x="39" y="61" class="num">321</text><text x="39" y="92" class="label">Contributions · 1 year</text>
 <text x="360" y="61" class="num">73</text><text x="360" y="92" class="label">Active days</text>
 <text x="625" y="61" class="num">8</text><text x="625" y="92" class="label">Public repos¹</text>
 <text x="891" y="61" class="num">1</text><text x="891" y="92" class="label">Stars earned¹</text>
