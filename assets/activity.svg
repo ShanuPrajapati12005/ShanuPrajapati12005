@@ -5,8 +5,8 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#fff4e3}
 .label{font-size:19px;fill:#cdc3d6}.num{font-size:40px;font-weight:bold}
 </style>
 <rect width="1120" height="382" fill="#100e19" rx="22"/>
-<text x="39" y="61" class="num">323</text><text x="39" y="92" class="label">Contributions · 1 year</text>
-<text x="360" y="61" class="num">74</text><text x="360" y="92" class="label">Active days</text>
+<text x="39" y="61" class="num">325</text><text x="39" y="92" class="label">Contributions · 1 year</text>
+<text x="360" y="61" class="num">75</text><text x="360" y="92" class="label">Active days</text>
 <text x="625" y="61" class="num">8</text><text x="625" y="92" class="label">Public repos¹</text>
 <text x="891" y="61" class="num">1</text><text x="891" y="92" class="label">Stars earned¹</text>
 <style>
@@ -201,7 +201,7 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#fff4e3}
 74.800%{transform:translate(1071.4px,160px)}
 75.200%{transform:translate(1071.4px,178px)}
 75.600%{transform:translate(1071.4px,196px)}
-76.000%{transform:translate(1091.1px,196px)}
+76.000%{transform:translate(1071.4px,214px)}
 76.400%{transform:translate(1091.1px,214px)}
 76.800%{transform:translate(1091.1px,232px)}
 77.200%{transform:translate(1091.1px,250px)}
@@ -338,6 +338,7 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#fff4e3}
 @keyframes bite187{0%,74.650%{fill:#ffcb72}74.800%,94.160%{fill:#282336}100%{fill:#ffcb72}}
 @keyframes bite188{0%,75.050%{fill:#ff783e}75.200%,94.160%{fill:#282336}100%{fill:#ff783e}}
 @keyframes bite189{0%,75.450%{fill:#743544}75.600%,94.160%{fill:#282336}100%{fill:#743544}}
+@keyframes bite190{0%,75.850%{fill:#743544}76.000%,94.160%{fill:#282336}100%{fill:#743544}}
 @media(prefers-reduced-motion:reduce){.segment{display:none}rect{animation:none!important}}
 </style>
 <rect x="39.0" y="117" width="16" height="15" rx="3" fill="#282336"/>
@@ -709,6 +710,7 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#fff4e3}
 <rect x="1063.4" y="153" width="16" height="15" rx="3" fill="#ffcb72" style="animation:bite187 31.25s linear -1.5s infinite"/>
 <rect x="1063.4" y="171" width="16" height="15" rx="3" fill="#ff783e" style="animation:bite188 31.25s linear -1.5s infinite"/>
 <rect x="1063.4" y="189" width="16" height="15" rx="3" fill="#743544" style="animation:bite189 31.25s linear -1.5s infinite"/>
+<rect x="1063.4" y="207" width="16" height="15" rx="3" fill="#743544" style="animation:bite190 31.25s linear -1.5s infinite"/>
 <g class="segment" style="animation-delay:-0.5s"><rect x="-4.6" y="-4.6" width="9.2" height="9.2" rx="5" fill="#105c74"/>
 </g>
 <g class="segment" style="animation-delay:-0.625s"><rect x="-5.1" y="-5.1" width="10.3" height="10.3" rx="5" fill="#157586"/>
@@ -728,14 +730,14 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#fff4e3}
 <g class="segment" style="animation-delay:-1.5s"><rect x="-9.0" y="-9.0" width="18.0" height="18.0" rx="5" fill="#dbfff4"/>
 <path d="M-4-2v4M4-2v4" stroke="#102128" stroke-width="3" stroke-linecap="round"/>
 </g>
-<rect x="39.00" y="277" width="511.05" height="10" fill="#ff7842"/>
-<circle cx="46" cy="317" r="6" fill="#ff7842"/><text x="60" y="323" font-size="18">JavaScript 49.0%</text>
-<rect x="550.05" y="277" width="249.58" height="10" fill="#a994ff"/>
-<circle cx="262" cy="317" r="6" fill="#a994ff"/><text x="276" y="323" font-size="18">TypeScript 24.0%</text>
-<rect x="799.63" y="277" width="201.51" height="10" fill="#63d5f6"/>
+<rect x="39.00" y="277" width="513.09" height="10" fill="#ff7842"/>
+<circle cx="46" cy="317" r="6" fill="#ff7842"/><text x="60" y="323" font-size="18">JavaScript 49.2%</text>
+<rect x="552.09" y="277" width="248.63" height="10" fill="#a994ff"/>
+<circle cx="262" cy="317" r="6" fill="#a994ff"/><text x="276" y="323" font-size="18">TypeScript 23.9%</text>
+<rect x="800.71" y="277" width="200.74" height="10" fill="#63d5f6"/>
 <circle cx="478" cy="317" r="6" fill="#63d5f6"/><text x="492" y="323" font-size="18">Python 19.3%</text>
-<rect x="1001.15" y="277" width="67.65" height="10" fill="#65dbb7"/>
+<rect x="1001.45" y="277" width="67.39" height="10" fill="#65dbb7"/>
 <circle cx="694" cy="317" r="6" fill="#65dbb7"/><text x="708" y="323" font-size="18">CSS 6.5%</text>
-<rect x="1068.80" y="277" width="12.20" height="10" fill="#ffd579"/>
+<rect x="1068.84" y="277" width="12.16" height="10" fill="#ffd579"/>
 <circle cx="910" cy="317" r="6" fill="#ffd579"/><text x="924" y="323" font-size="18">Other 1.2%</text>
-<text x="39" y="360" class="label">¹ Excludes forks · Languages by code size, excluding forks and profile</text><text x="1080" y="360" text-anchor="end" class="label">24 Dec 2026</text></svg>
+<text x="39" y="360" class="label">¹ Excludes forks · Languages by code size, excluding forks and profile</text><text x="1080" y="360" text-anchor="end" class="label">25 Dec 2026</text></svg>
