@@ -118,6 +118,18 @@ Click a cover to open the project, or expand **Under the hood** for the engineer
 <p><a href="https://github.com/ShanuPrajapati12005/BRD-AGENT"><strong>Source code ↗</strong></a></p>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://smartdesky.vercel.app/"><img src="./assets/smartdesky.svg" width="100%" alt="SmartDesky · AI helpdesk with sourced answers and support tickets"></a>
+<p>Ask a question in English, Hindi or Hinglish and check the source behind the answer. If you need help from a person, review the ticket drafted from your chat and track it through resolution.</p>
+<details>
+<summary><strong>Under the hood</strong></summary>
+<p>Gemini selects approved articles. The server checks each citation against the original text before showing an answer. Staff work from department queues, and admins can turn a resolved ticket into a reviewed knowledge base article.</p>
+<p><em>React · Node.js · Express · MongoDB · Gemini</em></p>
+</details>
+<p><a href="https://smartdesky.vercel.app/"><strong>Live demo ↗</strong></a></p>
+</td>
+</tr>
 </table>
 
 ## Tech stack
