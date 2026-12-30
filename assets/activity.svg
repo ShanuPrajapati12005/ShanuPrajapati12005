@@ -5,7 +5,7 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#fff4e3}
 .label{font-size:19px;fill:#cdc3d6}.num{font-size:40px;font-weight:bold}
 </style>
 <rect width="1120" height="382" fill="#100e19" rx="22"/>
-<text x="39" y="61" class="num">337</text><text x="39" y="92" class="label">Contributions · 1 year</text>
+<text x="39" y="61" class="num">348</text><text x="39" y="92" class="label">Contributions · 1 year</text>
 <text x="360" y="61" class="num">77</text><text x="360" y="92" class="label">Active days</text>
 <text x="625" y="61" class="num">8</text><text x="625" y="92" class="label">Public repos¹</text>
 <text x="891" y="61" class="num">1</text><text x="891" y="92" class="label">Stars earned¹</text>
@@ -277,7 +277,7 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#fff4e3}
 @keyframes bite20{0%,7.602%{fill:#bf4a39}7.752%,84.302%{fill:#282336}100%{fill:#bf4a39}}
 @keyframes bite29{0%,11.090%{fill:#743544}11.240%,85.930%{fill:#282336}100%{fill:#743544}}
 @keyframes bite31{0%,11.866%{fill:#743544}12.016%,86.202%{fill:#282336}100%{fill:#743544}}
-@keyframes bite38{0%,14.579%{fill:#bf4a39}14.729%,86.473%{fill:#282336}100%{fill:#bf4a39}}
+@keyframes bite38{0%,14.579%{fill:#743544}14.729%,86.473%{fill:#282336}100%{fill:#743544}}
 @keyframes bite35{0%,13.416%{fill:#743544}13.566%,86.473%{fill:#282336}100%{fill:#743544}}
 @keyframes bite33{0%,12.641%{fill:#743544}12.791%,86.473%{fill:#282336}100%{fill:#743544}}
 @keyframes bite45{0%,17.292%{fill:#743544}17.442%,86.744%{fill:#282336}100%{fill:#743544}}
@@ -316,7 +316,7 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#fff4e3}
 @keyframes bite97{0%,37.447%{fill:#743544}37.597%,89.457%{fill:#282336}100%{fill:#743544}}
 @keyframes bite102{0%,39.385%{fill:#743544}39.535%,89.457%{fill:#282336}100%{fill:#743544}}
 @keyframes bite108{0%,41.710%{fill:#743544}41.860%,89.729%{fill:#282336}100%{fill:#743544}}
-@keyframes bite107{0%,41.323%{fill:#ffcb72}41.473%,89.729%{fill:#282336}100%{fill:#ffcb72}}
+@keyframes bite107{0%,41.323%{fill:#ff783e}41.473%,89.729%{fill:#282336}100%{fill:#ff783e}}
 @keyframes bite106{0%,40.935%{fill:#bf4a39}41.085%,89.729%{fill:#282336}100%{fill:#bf4a39}}
 @keyframes bite111{0%,42.873%{fill:#743544}43.023%,90.000%{fill:#282336}100%{fill:#743544}}
 @keyframes bite120{0%,46.362%{fill:#743544}46.512%,90.271%{fill:#282336}100%{fill:#743544}}
@@ -327,14 +327,14 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#fff4e3}
 @keyframes bite130{0%,50.238%{fill:#743544}50.388%,91.085%{fill:#282336}100%{fill:#743544}}
 @keyframes bite129{0%,49.850%{fill:#ffcb72}50.000%,91.085%{fill:#282336}100%{fill:#ffcb72}}
 @keyframes bite136{0%,52.563%{fill:#ffcb72}52.713%,91.357%{fill:#282336}100%{fill:#ffcb72}}
-@keyframes bite137{0%,52.951%{fill:#bf4a39}53.101%,91.357%{fill:#282336}100%{fill:#bf4a39}}
+@keyframes bite137{0%,52.951%{fill:#743544}53.101%,91.357%{fill:#282336}100%{fill:#743544}}
 @keyframes bite141{0%,54.501%{fill:#bf4a39}54.651%,91.357%{fill:#282336}100%{fill:#bf4a39}}
 @keyframes bite142{0%,54.889%{fill:#ffcb72}55.039%,91.357%{fill:#282336}100%{fill:#ffcb72}}
 @keyframes bite149{0%,57.602%{fill:#ffcb72}57.752%,91.628%{fill:#282336}100%{fill:#ffcb72}}
 @keyframes bite148{0%,57.214%{fill:#743544}57.364%,91.628%{fill:#282336}100%{fill:#743544}}
 @keyframes bite151{0%,58.377%{fill:#743544}58.527%,91.899%{fill:#282336}100%{fill:#743544}}
 @keyframes bite158{0%,61.090%{fill:#743544}61.240%,92.442%{fill:#282336}100%{fill:#743544}}
-@keyframes bite165{0%,63.803%{fill:#ff783e}63.953%,92.713%{fill:#282336}100%{fill:#ff783e}}
+@keyframes bite165{0%,63.803%{fill:#bf4a39}63.953%,92.713%{fill:#282336}100%{fill:#bf4a39}}
 @keyframes bite166{0%,64.191%{fill:#743544}64.341%,92.713%{fill:#282336}100%{fill:#743544}}
 @keyframes bite167{0%,64.579%{fill:#743544}64.729%,92.984%{fill:#282336}100%{fill:#743544}}
 @keyframes bite169{0%,65.354%{fill:#743544}65.504%,93.256%{fill:#282336}100%{fill:#743544}}
@@ -343,12 +343,12 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#fff4e3}
 @keyframes bite179{0%,69.230%{fill:#743544}69.380%,93.798%{fill:#282336}100%{fill:#743544}}
 @keyframes bite177{0%,68.455%{fill:#743544}68.605%,93.798%{fill:#282336}100%{fill:#743544}}
 @keyframes bite185{0%,71.555%{fill:#bf4a39}71.705%,94.070%{fill:#282336}100%{fill:#bf4a39}}
-@keyframes bite186{0%,71.943%{fill:#ffcb72}72.093%,94.070%{fill:#282336}100%{fill:#ffcb72}}
-@keyframes bite187{0%,72.331%{fill:#ff783e}72.481%,94.070%{fill:#282336}100%{fill:#ff783e}}
+@keyframes bite186{0%,71.943%{fill:#ff783e}72.093%,94.070%{fill:#282336}100%{fill:#ff783e}}
+@keyframes bite187{0%,72.331%{fill:#bf4a39}72.481%,94.070%{fill:#282336}100%{fill:#bf4a39}}
 @keyframes bite188{0%,72.718%{fill:#743544}72.868%,94.070%{fill:#282336}100%{fill:#743544}}
 @keyframes bite189{0%,73.106%{fill:#743544}73.256%,94.070%{fill:#282336}100%{fill:#743544}}
 @keyframes bite190{0%,73.493%{fill:#743544}73.643%,94.070%{fill:#282336}100%{fill:#743544}}
-@keyframes bite195{0%,75.431%{fill:#bf4a39}75.581%,94.341%{fill:#282336}100%{fill:#bf4a39}}
+@keyframes bite195{0%,75.431%{fill:#ffcb72}75.581%,94.341%{fill:#282336}100%{fill:#ffcb72}}
 @media(prefers-reduced-motion:reduce){.segment{display:none}rect{animation:none!important}}
 </style>
 <rect x="39.0" y="117" width="16" height="15" rx="3" fill="#282336"/>
@@ -512,7 +512,7 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#fff4e3}
 <rect x="472.4" y="189" width="16" height="15" rx="3" fill="#743544" style="animation:bite31 32.25s linear -1.5s infinite"/>
 <rect x="472.4" y="207" width="16" height="15" rx="3" fill="#282336"/>
 <rect x="472.4" y="225" width="16" height="15" rx="3" fill="#282336"/>
-<rect x="492.1" y="117" width="16" height="15" rx="3" fill="#bf4a39" style="animation:bite38 32.25s linear -1.5s infinite"/>
+<rect x="492.1" y="117" width="16" height="15" rx="3" fill="#743544" style="animation:bite38 32.25s linear -1.5s infinite"/>
 <rect x="492.1" y="135" width="16" height="15" rx="3" fill="#282336"/>
 <rect x="492.1" y="153" width="16" height="15" rx="3" fill="#282336"/>
 <rect x="492.1" y="171" width="16" height="15" rx="3" fill="#743544" style="animation:bite35 32.25s linear -1.5s infinite"/>
@@ -597,7 +597,7 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#fff4e3}
 <rect x="708.8" y="207" width="16" height="15" rx="3" fill="#743544" style="animation:bite102 32.25s linear -1.5s infinite"/>
 <rect x="708.8" y="225" width="16" height="15" rx="3" fill="#282336"/>
 <rect x="728.5" y="117" width="16" height="15" rx="3" fill="#743544" style="animation:bite108 32.25s linear -1.5s infinite"/>
-<rect x="728.5" y="135" width="16" height="15" rx="3" fill="#ffcb72" style="animation:bite107 32.25s linear -1.5s infinite"/>
+<rect x="728.5" y="135" width="16" height="15" rx="3" fill="#ff783e" style="animation:bite107 32.25s linear -1.5s infinite"/>
 <rect x="728.5" y="153" width="16" height="15" rx="3" fill="#bf4a39" style="animation:bite106 32.25s linear -1.5s infinite"/>
 <rect x="728.5" y="171" width="16" height="15" rx="3" fill="#282336"/>
 <rect x="728.5" y="189" width="16" height="15" rx="3" fill="#282336"/>
@@ -639,7 +639,7 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#fff4e3}
 <rect x="827.0" y="207" width="16" height="15" rx="3" fill="#743544" style="animation:bite130 32.25s linear -1.5s infinite"/>
 <rect x="827.0" y="225" width="16" height="15" rx="3" fill="#ffcb72" style="animation:bite129 32.25s linear -1.5s infinite"/>
 <rect x="846.7" y="117" width="16" height="15" rx="3" fill="#ffcb72" style="animation:bite136 32.25s linear -1.5s infinite"/>
-<rect x="846.7" y="135" width="16" height="15" rx="3" fill="#bf4a39" style="animation:bite137 32.25s linear -1.5s infinite"/>
+<rect x="846.7" y="135" width="16" height="15" rx="3" fill="#743544" style="animation:bite137 32.25s linear -1.5s infinite"/>
 <rect x="846.7" y="153" width="16" height="15" rx="3" fill="#282336"/>
 <rect x="846.7" y="171" width="16" height="15" rx="3" fill="#282336"/>
 <rect x="846.7" y="189" width="16" height="15" rx="3" fill="#282336"/>
@@ -673,7 +673,7 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#fff4e3}
 <rect x="925.5" y="189" width="16" height="15" rx="3" fill="#282336"/>
 <rect x="925.5" y="207" width="16" height="15" rx="3" fill="#282336"/>
 <rect x="925.5" y="225" width="16" height="15" rx="3" fill="#743544" style="animation:bite158 32.25s linear -1.5s infinite"/>
-<rect x="945.2" y="117" width="16" height="15" rx="3" fill="#ff783e" style="animation:bite165 32.25s linear -1.5s infinite"/>
+<rect x="945.2" y="117" width="16" height="15" rx="3" fill="#bf4a39" style="animation:bite165 32.25s linear -1.5s infinite"/>
 <rect x="945.2" y="135" width="16" height="15" rx="3" fill="#743544" style="animation:bite166 32.25s linear -1.5s infinite"/>
 <rect x="945.2" y="153" width="16" height="15" rx="3" fill="#282336"/>
 <rect x="945.2" y="171" width="16" height="15" rx="3" fill="#282336"/>
@@ -710,14 +710,15 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#fff4e3}
 <rect x="1024.0" y="225" width="16" height="15" rx="3" fill="#743544" style="animation:bite177 32.25s linear -1.5s infinite"/>
 <rect x="1043.7" y="117" width="16" height="15" rx="3" fill="#282336"/>
 <rect x="1043.7" y="135" width="16" height="15" rx="3" fill="#bf4a39" style="animation:bite185 32.25s linear -1.5s infinite"/>
-<rect x="1043.7" y="153" width="16" height="15" rx="3" fill="#ffcb72" style="animation:bite186 32.25s linear -1.5s infinite"/>
-<rect x="1043.7" y="171" width="16" height="15" rx="3" fill="#ff783e" style="animation:bite187 32.25s linear -1.5s infinite"/>
+<rect x="1043.7" y="153" width="16" height="15" rx="3" fill="#ff783e" style="animation:bite186 32.25s linear -1.5s infinite"/>
+<rect x="1043.7" y="171" width="16" height="15" rx="3" fill="#bf4a39" style="animation:bite187 32.25s linear -1.5s infinite"/>
 <rect x="1043.7" y="189" width="16" height="15" rx="3" fill="#743544" style="animation:bite188 32.25s linear -1.5s infinite"/>
 <rect x="1043.7" y="207" width="16" height="15" rx="3" fill="#743544" style="animation:bite189 32.25s linear -1.5s infinite"/>
 <rect x="1043.7" y="225" width="16" height="15" rx="3" fill="#743544" style="animation:bite190 32.25s linear -1.5s infinite"/>
 <rect x="1063.4" y="117" width="16" height="15" rx="3" fill="#282336"/>
 <rect x="1063.4" y="135" width="16" height="15" rx="3" fill="#282336"/>
-<rect x="1063.4" y="153" width="16" height="15" rx="3" fill="#bf4a39" style="animation:bite195 32.25s linear -1.5s infinite"/>
+<rect x="1063.4" y="153" width="16" height="15" rx="3" fill="#ffcb72" style="animation:bite195 32.25s linear -1.5s infinite"/>
+<rect x="1063.4" y="171" width="16" height="15" rx="3" fill="#282336"/>
 <g class="segment" style="animation-delay:-0.5s"><rect x="-4.6" y="-4.6" width="9.2" height="9.2" rx="5" fill="#105c74"/>
 </g>
 <g class="segment" style="animation-delay:-0.625s"><rect x="-5.1" y="-5.1" width="10.3" height="10.3" rx="5" fill="#157586"/>
@@ -747,4 +748,4 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#fff4e3}
 <circle cx="694" cy="317" r="6" fill="#65dbb7"/><text x="708" y="323" font-size="18">CSS 6.5%</text>
 <rect x="1068.84" y="277" width="12.16" height="10" fill="#ffd579"/>
 <circle cx="910" cy="317" r="6" fill="#ffd579"/><text x="924" y="323" font-size="18">Other 1.2%</text>
-<text x="39" y="360" class="label">¹ Excludes forks · Languages by code size, excluding forks and profile</text><text x="1080" y="360" text-anchor="end" class="label">29 Dec 2026</text></svg>
+<text x="39" y="360" class="label">¹ Excludes forks · Languages by code size, excluding forks and profile</text><text x="1080" y="360" text-anchor="end" class="label">30 Dec 2026</text></svg>
