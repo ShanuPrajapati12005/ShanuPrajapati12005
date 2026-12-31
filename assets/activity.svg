@@ -5,8 +5,8 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#fff4e3}
 .label{font-size:19px;fill:#cdc3d6}.num{font-size:40px;font-weight:bold}
 </style>
 <rect width="1120" height="382" fill="#100e19" rx="22"/>
-<text x="39" y="61" class="num">348</text><text x="39" y="92" class="label">Contributions · 1 year</text>
-<text x="360" y="61" class="num">77</text><text x="360" y="92" class="label">Active days</text>
+<text x="39" y="61" class="num">362</text><text x="39" y="92" class="label">Contributions · 1 year</text>
+<text x="360" y="61" class="num">79</text><text x="360" y="92" class="label">Active days</text>
 <text x="625" y="61" class="num">8</text><text x="625" y="92" class="label">Public repos¹</text>
 <text x="891" y="61" class="num">1</text><text x="891" y="92" class="label">Stars earned¹</text>
 <style>
@@ -349,6 +349,8 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#fff4e3}
 @keyframes bite189{0%,73.106%{fill:#743544}73.256%,94.070%{fill:#282336}100%{fill:#743544}}
 @keyframes bite190{0%,73.493%{fill:#743544}73.643%,94.070%{fill:#282336}100%{fill:#743544}}
 @keyframes bite195{0%,75.431%{fill:#ffcb72}75.581%,94.341%{fill:#282336}100%{fill:#ffcb72}}
+@keyframes bite194{0%,75.044%{fill:#bf4a39}75.194%,94.341%{fill:#282336}100%{fill:#bf4a39}}
+@keyframes bite193{0%,74.656%{fill:#bf4a39}74.806%,94.341%{fill:#282336}100%{fill:#bf4a39}}
 @media(prefers-reduced-motion:reduce){.segment{display:none}rect{animation:none!important}}
 </style>
 <rect x="39.0" y="117" width="16" height="15" rx="3" fill="#282336"/>
@@ -718,7 +720,8 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#fff4e3}
 <rect x="1063.4" y="117" width="16" height="15" rx="3" fill="#282336"/>
 <rect x="1063.4" y="135" width="16" height="15" rx="3" fill="#282336"/>
 <rect x="1063.4" y="153" width="16" height="15" rx="3" fill="#ffcb72" style="animation:bite195 32.25s linear -1.5s infinite"/>
-<rect x="1063.4" y="171" width="16" height="15" rx="3" fill="#282336"/>
+<rect x="1063.4" y="171" width="16" height="15" rx="3" fill="#bf4a39" style="animation:bite194 32.25s linear -1.5s infinite"/>
+<rect x="1063.4" y="189" width="16" height="15" rx="3" fill="#bf4a39" style="animation:bite193 32.25s linear -1.5s infinite"/>
 <g class="segment" style="animation-delay:-0.5s"><rect x="-4.6" y="-4.6" width="9.2" height="9.2" rx="5" fill="#105c74"/>
 </g>
 <g class="segment" style="animation-delay:-0.625s"><rect x="-5.1" y="-5.1" width="10.3" height="10.3" rx="5" fill="#157586"/>
@@ -748,4 +751,4 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#fff4e3}
 <circle cx="694" cy="317" r="6" fill="#65dbb7"/><text x="708" y="323" font-size="18">CSS 6.5%</text>
 <rect x="1068.84" y="277" width="12.16" height="10" fill="#ffd579"/>
 <circle cx="910" cy="317" r="6" fill="#ffd579"/><text x="924" y="323" font-size="18">Other 1.2%</text>
-<text x="39" y="360" class="label">¹ Excludes forks · Languages by code size, excluding forks and profile</text><text x="1080" y="360" text-anchor="end" class="label">30 Dec 2026</text></svg>
+<text x="39" y="360" class="label">¹ Excludes forks · Languages by code size, excluding forks and profile</text><text x="1080" y="360" text-anchor="end" class="label">31 Dec 2026</text></svg>
