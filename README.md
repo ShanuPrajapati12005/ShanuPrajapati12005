@@ -64,6 +64,50 @@ Click a cover to open the project, or expand **Under the hood** for the engineer
 <p><a href="https://printosapp.vercel.app/"><strong>Live demo ↗</strong></a></p>
 </td>
 <td width="50%" valign="top">
+<a href="https://syncora-peach.vercel.app/"><img src="./assets/syncora.svg" width="100%" alt="Syncora"></a>
+<p>Turn a project goal into Kanban tasks and jump from a GitHub issue to a line in VS Code.</p>
+<details>
+<summary><strong>Under the hood</strong></summary>
+<p>Gemini breaks goals into tasks. A role-based API controls who can edit them, and WebSockets keep teammates’ boards in sync.</p>
+<p><em>React · Express · MongoDB · Gemini</em></p>
+</details>
+<p><a href="https://syncora-peach.vercel.app/"><strong>Live demo ↗</strong></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://smartdesky.vercel.app/"><img src="./assets/smartdesky.svg" width="100%" alt="SmartDesky · AI helpdesk with sourced answers and support tickets"></a>
+<p>Ask a question in English, Hindi or Hinglish and check the source behind the answer. If you need help from a person, review the ticket drafted from your chat and track it through resolution.</p>
+<details>
+<summary><strong>Under the hood</strong></summary>
+<p>Gemini selects approved articles. The server checks each citation against the original text before showing an answer. Staff work from department queues, and admins can turn a resolved ticket into a reviewed knowledge base article.</p>
+<p><em>React · Node.js · Express · MongoDB · Gemini</em></p>
+</details>
+<p><a href="https://smartdesky.vercel.app/"><strong>Live demo ↗</strong></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://meetmindapp.vercel.app/"><img src="./assets/meetmind.svg" width="100%" alt="MeetMind · AI lecture notes and practice"></a>
+<p>Turn lecture transcripts and recordings into structured notes, key terms and practice questions. Educators can share reviewed handouts with enrolled classes and track completion.</p>
+<details>
+<summary><strong>Under the hood</strong></summary>
+<p>A FastAPI backend runs a LangGraph pipeline for transcription and note generation with Groq. Supabase stores the lecture library, and transcript retrieval supports questions about the material. Educator courses, rosters and handouts use a separate SQLite database.</p>
+<p><em>Next.js · TypeScript · Python · FastAPI · LangGraph · Groq · Supabase</em></p>
+</details>
+<p><a href="https://meetmindapp.vercel.app/"><strong>Live demo ↗</strong></a> &nbsp;·&nbsp; <a href="https://meetmindapp.vercel.app/sample/orbits"><strong>Try a sample lesson ↗</strong></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://waypointwp.vercel.app/"><img src="./assets/waypoint.svg" width="100%" alt="WayPoint"></a>
+<p>Choose a target role and get a study plan that skips skills you already have.</p>
+<details>
+<summary><strong>Under the hood</strong></summary>
+<p>A diagnostic assessment identifies gaps. The FastAPI backend uses the results to generate role-specific milestones with Groq.</p>
+<p><em>React · Python · FastAPI · Groq</em></p>
+</details>
+<p><a href="https://waypointwp.vercel.app/"><strong>Live demo ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/ShanuPrajapati12005/WayPoint"><strong>Source code ↗</strong></a></p>
+</td>
+<td width="50%" valign="top">
 <a href="https://krikbuzz-live-qb78.onrender.com/"><img src="./assets/krikbuzz.svg" width="100%" alt="Krikbuzz Live"></a>
 <p>Follow simulated T10 matches, predict the next over and ask Gemini about the scorecard.</p>
 <details>
@@ -76,38 +120,6 @@ Click a cover to open the project, or expand **Under the hood** for the engineer
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://syncora-peach.vercel.app/"><img src="./assets/syncora.svg" width="100%" alt="Syncora"></a>
-<p>Turn a project goal into Kanban tasks and jump from a GitHub issue to a line in VS Code.</p>
-<details>
-<summary><strong>Under the hood</strong></summary>
-<p>Gemini breaks goals into tasks. A role-based API controls who can edit them, and WebSockets keep teammates’ boards in sync.</p>
-<p><em>React · Express · MongoDB · Gemini</em></p>
-</details>
-<p><a href="https://syncora-peach.vercel.app/"><strong>Live demo ↗</strong></a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://waypointwp.vercel.app/"><img src="./assets/waypoint.svg" width="100%" alt="WayPoint"></a>
-<p>Choose a target role and get a study plan that skips skills you already have.</p>
-<details>
-<summary><strong>Under the hood</strong></summary>
-<p>A diagnostic assessment identifies gaps. The FastAPI backend uses the results to generate role-specific milestones with Groq.</p>
-<p><em>React · Python · FastAPI · Groq</em></p>
-</details>
-<p><a href="https://waypointwp.vercel.app/"><strong>Live demo ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/ShanuPrajapati12005/WayPoint"><strong>Source code ↗</strong></a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://main.dymuqrw3pat94.amplifyapp.com/"><img src="./assets/airguard.svg" width="100%" alt="AirGuard"></a>
-<p>Compare air quality along different commute routes before heading out.</p>
-<details>
-<summary><strong>Under the hood</strong></summary>
-<p>AirGuard combines local air quality data with time outdoors to estimate exposure and display route comparisons on a map.</p>
-<p><em>React · TypeScript · Leaflet · AWS</em></p>
-</details>
-<p><a href="https://main.dymuqrw3pat94.amplifyapp.com/"><strong>Live demo ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/ShanuPrajapati12005/AirGuard"><strong>Source code ↗</strong></a></p>
-</td>
-<td width="50%" valign="top">
 <a href="https://github.com/ShanuPrajapati12005/BRD-AGENT"><img src="./assets/brd.svg" width="100%" alt="BRD Agent"></a>
 <p>Turn notes and wireframes into a business requirements document and flag contradictions.</p>
 <details>
@@ -117,29 +129,15 @@ Click a cover to open the project, or expand **Under the hood** for the engineer
 </details>
 <p><a href="https://github.com/ShanuPrajapati12005/BRD-AGENT"><strong>Source code ↗</strong></a></p>
 </td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-<a href="https://smartdesky.vercel.app/"><img src="./assets/smartdesky.svg" width="100%" alt="SmartDesky · AI helpdesk with sourced answers and support tickets"></a>
-<p>Ask a question in English, Hindi or Hinglish and check the source behind the answer. If you need help from a person, review the ticket drafted from your chat and track it through resolution.</p>
+<td width="50%" valign="top">
+<a href="https://main.dymuqrw3pat94.amplifyapp.com/"><img src="./assets/airguard.svg" width="100%" alt="AirGuard"></a>
+<p>Compare air quality along different commute routes before heading out.</p>
 <details>
 <summary><strong>Under the hood</strong></summary>
-<p>Gemini selects approved articles. The server checks each citation against the original text before showing an answer. Staff work from department queues, and admins can turn a resolved ticket into a reviewed knowledge base article.</p>
-<p><em>React · Node.js · Express · MongoDB · Gemini</em></p>
+<p>AirGuard combines local air quality data with time outdoors to estimate exposure and display route comparisons on a map.</p>
+<p><em>React · TypeScript · Leaflet · AWS</em></p>
 </details>
-<p><a href="https://smartdesky.vercel.app/"><strong>Live demo ↗</strong></a></p>
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-<a href="https://meetmindapp.vercel.app/"><img src="./assets/meetmind.svg" width="100%" alt="MeetMind · AI lecture notes and practice"></a>
-<p>Turn lecture transcripts and recordings into structured notes, key terms and practice questions. Educators can share reviewed handouts with enrolled classes and track completion.</p>
-<details>
-<summary><strong>Under the hood</strong></summary>
-<p>A FastAPI backend runs a LangGraph pipeline for transcription and note generation with Groq. Supabase stores the lecture library, and transcript retrieval supports questions about the material. Educator courses, rosters and handouts use a separate SQLite database.</p>
-<p><em>Next.js · TypeScript · Python · FastAPI · LangGraph · Groq · Supabase</em></p>
-</details>
-<p><a href="https://meetmindapp.vercel.app/"><strong>Live demo ↗</strong></a> &nbsp;·&nbsp; <a href="https://meetmindapp.vercel.app/sample/orbits"><strong>Try a sample lesson ↗</strong></a></p>
+<p><a href="https://main.dymuqrw3pat94.amplifyapp.com/"><strong>Live demo ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/ShanuPrajapati12005/AirGuard"><strong>Source code ↗</strong></a></p>
 </td>
 </tr>
 </table>
