@@ -130,6 +130,18 @@ Click a cover to open the project, or expand **Under the hood** for the engineer
 <p><a href="https://smartdesky.vercel.app/"><strong>Live demo ↗</strong></a></p>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://meetmindapp.vercel.app/"><img src="./assets/meetmind.svg" width="100%" alt="MeetMind · AI lecture notes and practice"></a>
+<p>Turn lecture transcripts and recordings into structured notes, key terms and practice questions. Educators can share reviewed handouts with enrolled classes and track completion.</p>
+<details>
+<summary><strong>Under the hood</strong></summary>
+<p>A FastAPI backend runs a LangGraph pipeline for transcription and note generation with Groq. Supabase stores the lecture library, and transcript retrieval supports questions about the material. Educator courses, rosters and handouts use a separate SQLite database.</p>
+<p><em>Next.js · TypeScript · Python · FastAPI · LangGraph · Groq · Supabase</em></p>
+</details>
+<p><a href="https://meetmindapp.vercel.app/"><strong>Live demo ↗</strong></a> &nbsp;·&nbsp; <a href="https://meetmindapp.vercel.app/sample/orbits"><strong>Try a sample lesson ↗</strong></a></p>
+</td>
+</tr>
 </table>
 
 ## Tech stack
