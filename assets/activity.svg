@@ -723,6 +723,7 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#fff4e3}
 <rect x="1063.4" y="171" width="16" height="15" rx="3" fill="#bf4a39" style="animation:bite194 32.25s linear -1.5s infinite"/>
 <rect x="1063.4" y="189" width="16" height="15" rx="3" fill="#bf4a39" style="animation:bite193 32.25s linear -1.5s infinite"/>
 <rect x="1063.4" y="207" width="16" height="15" rx="3" fill="#282336"/>
+<rect x="1063.4" y="225" width="16" height="15" rx="3" fill="#282336"/>
 <g class="segment" style="animation-delay:-0.5s"><rect x="-4.6" y="-4.6" width="9.2" height="9.2" rx="5" fill="#105c74"/>
 </g>
 <g class="segment" style="animation-delay:-0.625s"><rect x="-5.1" y="-5.1" width="10.3" height="10.3" rx="5" fill="#157586"/>
@@ -752,4 +753,4 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#fff4e3}
 <circle cx="694" cy="317" r="6" fill="#65dbb7"/><text x="708" y="323" font-size="18">CSS 6.5%</text>
 <rect x="1068.84" y="277" width="12.16" height="10" fill="#ffd579"/>
 <circle cx="910" cy="317" r="6" fill="#ffd579"/><text x="924" y="323" font-size="18">Other 1.2%</text>
-<text x="39" y="360" class="label">¹ Excludes forks · Languages by code size, excluding forks and profile</text><text x="1080" y="360" text-anchor="end" class="label">01 Jan 2027</text></svg>
+<text x="39" y="360" class="label">¹ Excludes forks · Languages by code size, excluding forks and profile</text><text x="1080" y="360" text-anchor="end" class="label">02 Jan 2027</text></svg>
